@@ -1,1 +1,1 @@
-Welcome to the learning-template wiki!
+Instead of using https://github.com/hchiam/generator-hchiam-learning
